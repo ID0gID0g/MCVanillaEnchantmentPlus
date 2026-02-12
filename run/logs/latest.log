@@ -1,0 +1,79 @@
+[02:37:36] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.2+13-LTS-58; Oracle Corporation null) on Windows 10 10.0 (amd64)
+[02:37:36] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-69-main@94d0c97 (2025-12-30T20:33:30Z) for Minecraft 1.21.11
+[02:37:37] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[02:37:37] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[02:37:37] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - EnchantmentPlus (1.0-SNAPSHOT)
+[02:37:43] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[02:37:45] [ServerMain/INFO]: Loaded 1470 recipes
+[02:37:45] [ServerMain/INFO]: Loaded 1584 advancements
+[02:37:45] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[02:37:45] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 330,7ms
+[02:37:45] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[02:37:45] [Server thread/INFO]: Loading properties
+[02:37:45] [Server thread/INFO]: This server is running Paper version 1.21.11-69-main@94d0c97 (2025-12-30T20:33:30Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[02:37:45] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[02:37:45] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[02:37:45] [Server thread/INFO]: Using 4 threads for Netty based IO
+[02:37:46] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[02:37:46] [Server thread/INFO]: Default game type: SURVIVAL
+[02:37:46] [Server thread/INFO]: Generating keypair
+[02:37:46] [Server thread/INFO]: Starting Minecraft server on *:25565
+[02:37:46] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[02:37:46] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[02:37:46] [Server thread/INFO]: [EnchantmentPlus] Loading server plugin EnchantmentPlus v1.0-SNAPSHOT
+[02:37:46] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[02:37:46] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[02:37:46] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[02:37:46] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[02:37:46] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[02:37:46] [Server thread/INFO]: Preparing level "world"
+[02:37:47] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[02:37:47] [Server thread/INFO]: Prepared spawn area in 1 ms
+[02:37:47] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[02:37:47] [Server thread/INFO]: Prepared spawn area in 0 ms
+[02:37:47] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[02:37:47] [Server thread/INFO]: Prepared spawn area in 2 ms
+[02:37:47] [Server thread/INFO]: Done preparing level "world" (0.575s)
+[02:37:47] [Server thread/INFO]: [EnchantmentPlus] Enabling EnchantmentPlus v1.0-SNAPSHOT
+[02:37:47] [Server thread/INFO]: [spark] Starting background profiler...
+[02:37:47] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows10/amd64), so the built-in Java engine will be used instead.
+[02:37:47] [Server thread/INFO]: Running delayed init tasks
+[02:37:47] [Server thread/INFO]: Done (11.383s)! For help, type "help"
+[02:37:57] [User Authenticator #0/INFO]: UUID of player VLuckyDog is 30e92f6f-941e-3003-8a1f-e911a2208028
+[02:37:58] [Server thread/INFO]: VLuckyDog joined the game
+[02:37:58] [Server thread/INFO]: VLuckyDog[/127.0.0.1:54193] logged in with entity id 50 at ([world]17.092305608893817, 112.0, -61.10939861003984)
+[02:38:03] [Server thread/WARN]: [ca.spottedleaf.moonrise.patches.chunk_system.level.entity.EntityLookup] Entity uuid already exists: f7bc56f3-f9b6-4e98-9853-d2028ff06bf9, mapped to Chicken['Chicken'/130, uuid='f7bc56f3-f9b6-4e98-9853-d2028ff06bf9', l='ServerLevel[world]', x=-157.86, y=72.72, z=-30.16, cpos=[-10, -2], tl=0, v=true], can't add Chicken['Chicken'/177, uuid='f7bc56f3-f9b6-4e98-9853-d2028ff06bf9', l='ServerLevel[world]', x=-160.03, y=72.00, z=-28.89, cpos=[-11, -2], tl=0, v=false]
+[02:38:22] [Server thread/INFO]: [VLuckyDog: Set own game mode to Survival Mode]
+[02:40:19] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:40:33] [Server thread/INFO]: [VLuckyDog: Set own game mode to Survival Mode]
+[02:41:00] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:42:01] [Server thread/INFO]: VLuckyDog issued server command: /enchant VLuckyDog lightcloud:expansion 3
+[02:42:01] [Server thread/INFO]: [VLuckyDog: Applied enchantment Expansion III to VLuckyDog's item]
+[02:42:07] [Server thread/INFO]: [VLuckyDog: Set own game mode to Survival Mode]
+[02:42:48] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:43:16] [Server thread/INFO]: VLuckyDog issued server command: /enchant VLuckyDog lightcloud:magnetism
+[02:43:16] [Server thread/INFO]: [VLuckyDog: Applied enchantment Magnetism to VLuckyDog's item]
+[02:43:21] [Server thread/INFO]: VLuckyDog issued server command: /enchant VLuckyDog lightcloud:timber 3
+[02:43:21] [Server thread/INFO]: [VLuckyDog: Applied enchantment Timber III to VLuckyDog's item]
+[02:43:31] [Server thread/INFO]: [VLuckyDog: Set own game mode to Survival Mode]
+[02:44:56] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:44:57] [Server thread/INFO]: [VLuckyDog: Set own game mode to Spectator Mode]
+[02:45:25] [Server thread/INFO]: VLuckyDog issued server command: /effect give VLuckyDog minecraft:night_vision infinite 1 true
+[02:45:25] [Server thread/INFO]: [VLuckyDog: Applied effect Night Vision to VLuckyDog]
+[02:47:15] [Server thread/INFO]: VLuckyDog has made the advancement [Minecraft: Trial(s) Edition]
+[02:47:17] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:48:04] [Server thread/INFO]: [VLuckyDog: Set own game mode to Spectator Mode]
+[02:48:12] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:48:36] [Server thread/INFO]: [VLuckyDog: Set own game mode to Spectator Mode]
+[02:48:40] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:48:48] [Server thread/INFO]: VLuckyDog has made the advancement [Under Lock and Key]
+[02:49:52] [Server thread/INFO]: VLuckyDog has made the advancement [Who Needs Rockets?]
+[02:49:55] [Server thread/INFO]: [VLuckyDog: Set own game mode to Spectator Mode]
+[02:49:56] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:50:03] [Server thread/INFO]: [VLuckyDog: Set own game mode to Spectator Mode]
+[02:50:04] [Server thread/INFO]: [VLuckyDog: Set own game mode to Creative Mode]
+[02:50:05] [Server thread/INFO]: [VLuckyDog: Set own game mode to Survival Mode]
+[02:51:18] [Server thread/INFO]: VLuckyDog fell from a high place
+[02:51:25] [Server thread/INFO]: VLuckyDog lost connection: Disconnected
+[02:51:25] [Server thread/INFO]: VLuckyDog left the game

@@ -1,0 +1,66 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:bone_meal": 362,
+      "minecraft:enchanted_book": 2,
+      "minecraft:lead": 416,
+      "minecraft:fire_charge": 341,
+      "minecraft:anvil": 1,
+      "minecraft:bundle": 17
+    },
+    "minecraft:picked_up": {
+      "minecraft:wind_charge": 2,
+      "minecraft:lead": 416,
+      "minecraft:anvil": 1,
+      "minecraft:trial_key": 1,
+      "minecraft:enchanted_book": 2,
+      "minecraft:stick": 1,
+      "minecraft:fire_charge": 341,
+      "minecraft:emerald": 3,
+      "minecraft:arrow": 4,
+      "minecraft:honey_bottle": 2,
+      "minecraft:bundle": 17,
+      "minecraft:bone_meal": 362
+    },
+    "minecraft:used": {
+      "minecraft:wind_charge": 43,
+      "minecraft:anvil": 4,
+      "minecraft:bundle": 32,
+      "minecraft:netherite_axe": 126,
+      "minecraft:trial_key": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 138,
+      "minecraft:walk_one_cm": 34858,
+      "minecraft:leave_game": 3,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 1570,
+      "minecraft:play_time": 33242,
+      "minecraft:damage_dealt": 120,
+      "minecraft:jump": 200,
+      "minecraft:time_since_death": 117,
+      "minecraft:drop": 40,
+      "minecraft:open_barrel": 3,
+      "minecraft:sprint_one_cm": 27696,
+      "minecraft:open_chest": 3,
+      "minecraft:fall_one_cm": 42339,
+      "minecraft:total_world_time": 33242,
+      "minecraft:fly_one_cm": 286201,
+      "minecraft:interact_with_anvil": 4,
+      "minecraft:walk_on_water_one_cm": 727,
+      "minecraft:crouch_one_cm": 112,
+      "minecraft:sneak_time": 1025,
+      "minecraft:deaths": 5
+    },
+    "minecraft:killed": {
+      "minecraft:armadillo": 1
+    },
+    "minecraft:mined": {
+      "minecraft:tall_grass": 2,
+      "minecraft:oak_log": 17,
+      "minecraft:dead_bush": 1,
+      "minecraft:acacia_log": 105
+    }
+  },
+  "DataVersion": 4671
+}

@@ -1,0 +1,6 @@
+name: EnchantmentPlus
+version: '1.0-SNAPSHOT'
+main: su.lightcloud.idogidog.EnchantmentPlus
+api-version: '1.21'
+description: Плагин на кастомные зачарования, написанный для проекта LightCloud
+bootstrapper: su.lightcloud.idogidog.bootstrap.Bootstrap
